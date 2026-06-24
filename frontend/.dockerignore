@@ -1,0 +1,13 @@
+node_modules
+.next
+.git
+.github
+Dockerfile*
+docker-compose*
+README.md
+.env
+.env.*
+npm-debug.log
+yarn-error.log
+coverage
+dist
